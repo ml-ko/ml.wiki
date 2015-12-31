@@ -1,4 +1,5 @@
-링크 : https://www.coursera.org/course/ml 
+링크 : https://www.coursera.org/course/ml
+ 
     * youtube에서 검색하시면 107개짜리 플레이 리스트입니다.
 
 Week 1
