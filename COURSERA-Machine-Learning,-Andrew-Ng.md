@@ -1,10 +1,14 @@
-링크 : https://www.coursera.org/course/ml
+[강좌 링크](https://www.coursera.org/course/ml)
  
-    * youtube에서 검색하시면 107개짜리 플레이 리스트입니다.
+    * youtube에서 'coursera machine learning' 검색 후 107개짜리 플레이 리스트입니다.
 
 Week 1
-    1. Introduction
+1. 
+Introduction
+
+
     2. Linear Regression with One Variable
+
     3. Linear Algebra Review
 
 Week 2
